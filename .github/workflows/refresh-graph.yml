@@ -1,0 +1,53 @@
+# Refresh the public contribution graph every five days or on demand.
+
+name: Refresh contribution graph
+
+on:
+  schedule:
+    - cron: '23 7 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: profile-graph
+
+jobs:
+  refresh:
+    if: github.repository == '1F43/1F43' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check the five-day interval
+        id: schedule
+        run: |
+          # Calendar-day cron steps restart on the first of each month.
+          day=$(( $(date -u +%s) / 86400 ))
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]] || (( day % 5 == 0 )); then
+            echo "due=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: steps.schedule.outputs.due == 'true'
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        if: steps.schedule.outputs.due == 'true'
+        with:
+          node-version: '22'
+
+      - name: Fetch and validate the public calendars
+        if: steps.schedule.outputs.due == 'true'
+        run: node --experimental-strip-types src/generate.mts --refresh
+
+      - name: Save changed graph files
+        if: steps.schedule.outputs.due == 'true'
+        run: |
+          git add -- data/calendar.json assets/aurora.svg
+          if git diff --cached --quiet; then
+            echo "Graph is already current."
+            exit 0
+          fi
+          git config user.name "1F43"
+          git config user.email "105920201+1F43@users.noreply.github.com"
+          git commit -m "Refresh contribution graph"
+          git push
