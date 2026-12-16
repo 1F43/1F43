@@ -1,0 +1,37 @@
+Technology icons
+Paths are scaled, positioned and recolored for light and dark backgrounds.
+Simple Icons 16.41.0 and 11.15.0 (Docker and Redis) https://simpleicons.org/
+The collection uses CC0 1.0. Individual artwork rights and trademarks remain separate.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Git Logo by Jason Long, https://git-scm.com/community/logos
+Creative Commons Attribution 3.0 Unported https://creativecommons.org/licenses/by/3.0/
+
+Angular icon by the Angular team at Google, https://angular.dev/press-kit
+Creative Commons Attribution 4.0 International https://creativecommons.org/licenses/by/4.0/
+
+Vue.js logo by Evan You, https://github.com/vuejs/art
+The adapted Vue.js logo is shared under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Vue.js artwork conditions https://github.com/vuejs/art/blob/a1c78b74569b70a25300925b4eacfefcc143b8f6/README.md
+
+.NET artwork by the .NET authors, https://github.com/dotnet/brand
+Simple Icons lists this asset under CC0 1.0.
+
+The marks identify technologies. No affiliation, sponsorship or endorsement is implied.
+Python and the Python logo are trademarks of the Python Software Foundation. This project is not affiliated with the PSF.
+Git and the Git logo are trademarks or registered trademarks of Software Freedom Conservancy, Inc.
+Angular is a trademark of Google LLC.
+Java is a registered trademark of Oracle and/or its affiliates.
+TypeScript, C#, .NET and ASP.NET Core are Microsoft technologies. Microsoft marks belong to Microsoft Corporation.
+Tailwind CSS and the Tailwind CSS logo are trademarks of Tailwind Labs Inc.
+React and its logo are trademarks of Meta Platforms, Inc.
+Node.js® is a trademark of the OpenJS Foundation.
+Spring® is a trademark of Broadcom Inc. and/or its subsidiaries.
+Postgres, PostgreSQL and the Slonik logo are registered trademarks of the PostgreSQL Community Association of Canada.
+MongoDB® and the leaf logo are trademarks of MongoDB, Inc.
+Redis is a registered trademark of Redis Ltd. Any rights therein are reserved to Redis Ltd.
+Docker and the Docker logo are trademarks or registered trademarks of Docker, Inc. in the United States and/or other countries.
+
+Java and C# paths from Devicon v2.17.0, https://github.com/devicons/devicon/tree/v2.17.0
+See Devicon.txt for the MIT license and copyright notice.
